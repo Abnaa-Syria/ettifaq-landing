@@ -21,7 +21,7 @@ export const site = {
   builder: {
     name: 'قيمة تك',
     nameEn: 'Qeema Tech',
-    url: null as string | null,
+    url: 'https://qeematech.net/' as string | null,
   },
 }
 
