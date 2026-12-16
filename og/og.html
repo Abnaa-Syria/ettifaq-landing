@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<!-- Source of public/og-image.png (link previews). Regenerate with og/render.sh. -->
+<style>
+  @font-face { font-family: Almarai; src: url(../public/fonts/Almarai-ExtraBold.woff2); font-weight: 800; }
+  @font-face { font-family: Cairo; src: url(../public/fonts/Cairo-Variable.woff2); font-weight: 200 1000; }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: radial-gradient(circle at 15% 85%, rgba(245,117,29,.35), transparent 40%),
+                linear-gradient(135deg, #01132b 0%, #01286b 60%, #0d4a96 100%);
+    font-family: Cairo, sans-serif; color: white; position: relative;
+  }
+  .grid { position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
+    background-size: 48px 48px; }
+  .text { position: absolute; right: 80px; top: 64px; width: 600px; }
+  .logo { height: 84px; }
+  h1 { font-family: Almarai; font-weight: 800; font-size: 56px; line-height: 1.3; margin: 34px 0 16px; }
+  h1 span { color: #f69730; }
+  p { font-size: 28px; margin: 0; color: #e6eaf0; font-weight: 600; }
+  .url { position: absolute; right: 80px; bottom: 48px; font-size: 24px; font-weight: 700;
+    background: #f5751d; padding: 10px 26px; border-radius: 999px; direction: ltr; }
+  .phone { position: absolute; width: 230px; aspect-ratio: 390/844; border-radius: 34px;
+    background: #0b0f17; padding: 8px; box-shadow: 0 40px 80px -20px rgba(0,0,0,.6); }
+  .phone img { width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 27px; display: block; }
+  .p1 { left: 90px; top: 70px; transform: rotate(-8deg); }
+  .p2 { left: 300px; top: 110px; transform: rotate(7deg); }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="phone p1"><img src="home_general.webp" /></div>
+  <div class="phone p2"><img src="agreement_details.webp" /></div>
+  <div class="text">
+    <img class="logo" src="../public/brand/logo-horizontal-white.png" />
+    <h1>العروض والطلبات<br />في مكان واحد..<br /><span>والاتفاق موثّق</span></h1>
+    <p>فرص أكبر .. اتفاقات أكثر</p>
+  </div>
+  <div class="url">ettifaq-kw.com</div>
+</body>
+</html>

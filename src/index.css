@@ -1,0 +1,101 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Cairo';
+  src: url('/fonts/Cairo-Variable.woff2') format('woff2');
+  font-weight: 200 1000;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Almarai';
+  src: url('/fonts/Almarai-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Almarai';
+  src: url('/fonts/Almarai-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Almarai';
+  src: url('/fonts/Almarai-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-display: swap;
+}
+
+/* The app's palette (mobile lib/core/theme/app_colors.dart). */
+@theme {
+  --font-sans: 'Cairo', system-ui, sans-serif;
+  --font-display: 'Almarai', 'Cairo', system-ui, sans-serif;
+
+  --color-navy-50: #e6eaf0;
+  --color-navy-100: #b1bed0;
+  --color-navy-200: #8b9fb9;
+  --color-navy-300: #567398;
+  --color-navy-400: #355885;
+  --color-navy-500: #01286b;
+  --color-navy-600: #0d4a96;
+  --color-navy-700: #032e66;
+  --color-navy-900: #01132b;
+  --color-orange-50: #fef5ea;
+  --color-orange-100: #fcdfbf;
+  --color-orange-400: #f69730;
+  --color-orange-500: #f5751d;
+  --color-page: #fbfdfe;
+  --color-ink: #111827;
+  --color-ink-soft: #4b5563;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+body {
+  @apply bg-page font-sans text-ink antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--color-orange-500);
+  color: white;
+}
+
+/* Faint grid on the dark sections. */
+.bg-grid {
+  background-image:
+    linear-gradient(rgb(255 255 255 / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, var(--color-orange-400), var(--color-orange-500));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(50%);
+  }
+}
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+}
