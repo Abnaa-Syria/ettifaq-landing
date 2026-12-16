@@ -18,7 +18,7 @@ apt install -y nodejs
 # مكان الكود ومكان الملفات المنشورة
 mkdir -p /opt/ettifaq /var/www/ettifaq-kw.com/html /var/www/admin.ettifaq-kw.com/html
 cd /opt/ettifaq
-git clone <رابط ريبو صفحة الهبوط> etifaq-landing
+git clone https://github.com/Abnaa-Syria/ettifaq-landing.git etifaq-landing
 git clone https://github.com/Abnaa-Syria/ettifaq-dashboard.git etifaq-dashboard
 ```
 
