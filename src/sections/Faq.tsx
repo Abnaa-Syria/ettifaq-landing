@@ -9,7 +9,7 @@ import { faqs } from '@/content/site'
 export function Faq() {
   const [open, setOpen] = useState<number | null>(0)
   return (
-    <section id="faq" className="py-24 lg:py-32">
+    <section id="faq" className="pt-24 pb-20 lg:pt-32 lg:pb-24">
       <div className="mx-auto max-w-3xl px-5 lg:px-8">
         <SectionHeading eyebrow="الأسئلة الشائعة" title="عندك سؤال؟ عندنا الجواب" />
         <div className="space-y-4">

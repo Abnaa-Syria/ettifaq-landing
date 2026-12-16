@@ -8,7 +8,7 @@ import { site } from '@/content/site'
 
 export function DownloadCta() {
   return (
-    <section id="download" className="px-5 pb-24 lg:px-8 lg:pb-32">
+    <section id="download" className="relative z-10 -mb-32 px-5 lg:px-8">
       <Reveal className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-navy-500 via-navy-700 to-navy-900 px-8 py-16 lg:px-16 lg:py-20">
         <div className="bg-grid absolute inset-0" />
         <div className="absolute -bottom-32 -left-20 h-96 w-96 rounded-full bg-orange-500/30 blur-[100px]" />

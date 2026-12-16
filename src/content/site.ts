@@ -17,6 +17,12 @@ export const site = {
     instagram: null as string | null,
     x: null as string | null,
   },
+  /** The studio that built Ettifaq (footer credit). */
+  builder: {
+    name: 'قيمة تك',
+    nameEn: 'Qeema Tech',
+    url: null as string | null,
+  },
 }
 
 export const nav = [
@@ -80,12 +86,16 @@ export const features = [
 ]
 
 export const screens = [
-  { key: 'home', label: 'الرئيسية', caption: 'آخر العروض والطلبات من كل القطاعات.' },
-  { key: 'details', label: 'تفاصيل المنشور', caption: 'الصور والوصف والمستندات وزر التقديم.' },
-  { key: 'offer', label: 'تقديم عرض', caption: 'القيمة وموعد التسليم والشروط والمرفقات.' },
-  { key: 'chat', label: 'المحادثات', caption: 'تفاوض مباشر بالرسائل والصور.' },
-  { key: 'agreement', label: 'الاتفاق', caption: 'حالة الاتفاق والعقد والتقييم.' },
-  { key: 'profile', label: 'الملف التجاري', caption: 'الهوية والتقييم ومعرض الأعمال.' },
+  { key: 'home', label: 'الرئيسية', caption: 'آخر العروض والطلبات من كل القطاعات، مع البحث والفلاتر.' },
+  { key: 'details', label: 'تفاصيل المنشور', caption: 'الصور والوصف والمستندات، وتقديم عرضك أو طلبك بضغطة.' },
+  { key: 'offer', label: 'تقديم عرض', caption: 'القيمة وموعد التسليم والشروط والمرفقات في نموذج واحد.' },
+  { key: 'request', label: 'مراجعة العرض', caption: 'اقبل أو عدّل أو ارفض، مع سجلّ لكل نسخة من الشروط.' },
+  { key: 'chat', label: 'المحادثات', caption: 'تفاوض مباشر بالرسائل والصور دون مشاركة رقمك.' },
+  { key: 'agreement', label: 'الاتفاق', caption: 'رقم الاتفاق وحالته والعقد الإلكتروني والتقييم.' },
+  { key: 'profile', label: 'الملف التجاري', caption: 'الهوية والتقييم ومعرض الأعمال ووسائل التواصل.' },
+  { key: 'promote', label: 'روّج منشورك', caption: 'اختر مدة الترويج وادفع، ويظهر منشورك في الأعلى.' },
+  { key: 'subscriptions', label: 'الباقات', caption: 'باقات اشتراك بمزايا وحدود تناسب حجم نشاطك.' },
+  { key: 'stats', label: 'الإحصائيات', caption: 'أداء منشوراتك وعروضك واتفاقاتك في لوحة واحدة.' },
 ] as const
 
 export const sectors = [
